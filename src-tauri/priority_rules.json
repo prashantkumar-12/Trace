@@ -1,0 +1,17 @@
+{
+  "factors": {
+    "production_outage": { "label": "Production platform or critical pipeline completely unavailable", "points": 40 },
+    "data_loss": { "label": "Active data loss or serious data corruption", "points": 40 },
+    "multiple_pipelines_failing": { "label": "Multiple critical pipelines affected", "points": 30 },
+    "business_process_blocked": { "label": "Business-critical process blocked", "points": 30 },
+    "production_pipeline_failed": { "label": "Production pipeline failed", "points": 20 },
+    "data_delayed": { "label": "Important dataset incomplete or delayed", "points": 15 },
+    "repeated_failures": { "label": "Repeated failures observed", "points": 10 },
+    "no_workaround": { "label": "No reasonable workaround exists", "points": 15 },
+    "workaround_available": { "label": "Workaround available", "points": -10 },
+    "development_only": { "label": "Development-only issue, no production impact", "points": -25 },
+    "documentation_only": { "label": "Documentation-only change", "points": -40 }
+  },
+  "thresholds": { "p1": 70, "p2": 40, "p3": 15 },
+  "min_evidence": 1
+}

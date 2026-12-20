@@ -1,0 +1,22 @@
+[
+  {
+    "id": "DATA-160",
+    "title": "Payments pipeline schema drift",
+    "summary": "Upstream export added two columns; staging load rejects rows until mapping is updated.",
+    "status": "Open",
+    "reporter": "Casey Morgan",
+    "component": "Warehouse / Payments",
+    "created": "2026-08-01",
+    "signals": ["production_pipeline_failed", "data_delayed", "workaround_available"]
+  },
+  {
+    "id": "DATA-161",
+    "title": "Update runbook for orders reprocess",
+    "summary": "Document the manual reprocess steps for orders fact partitions.",
+    "status": "Open",
+    "reporter": "Sam Rivera",
+    "component": "Warehouse / Documentation",
+    "created": "2026-08-03",
+    "signals": ["documentation_only"]
+  }
+]

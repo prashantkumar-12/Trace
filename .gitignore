@@ -1,0 +1,17 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+
+# local data and secrets
+*.db
+*.db-*
+*.sqlite
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode
+.idea
